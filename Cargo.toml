@@ -1,0 +1,9 @@
+[package]
+name = "diary"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk4 = { version = "0.7.1", features = ["v4_6"] }
+libadwaita = { version = "0.5.1", features = ["v1_2"] }
+glib = "0.18.2"
